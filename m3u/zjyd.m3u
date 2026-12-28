@@ -9,6 +9,8 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236847/1/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236940/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="电影4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/1905电影网.png" group-title="4K频道",电影4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236683/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="求索纪录4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/求索纪录4K.png" group-title="4K频道",求索纪录4K
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236855/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/浙江卫视4K.png" group-title="4K频道",浙江卫视4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236944/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/湖南卫视4K.png" group-title="4K频道",湖南卫视4K
@@ -21,14 +23,22 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236938/1/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236950/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/广东卫视4K.png" group-title="4K频道",广东卫视4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236942/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="求索纪录4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/求索纪录4K.png" group-title="4K频道",求索纪录4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236855/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东卫视4K.png" group-title="4K频道",山东卫视4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236946/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/深圳卫视4K.png" group-title="4K频道",深圳卫视4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236849/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/四川卫视4K.png" group-title="4K频道",四川卫视4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236851/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重庆卫视4K.png" group-title="4K频道",重庆卫视4K
+http://39.137.94.232:80/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221237034/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天津卫视4K.png" group-title="4K频道",天津卫视4K
+http://39.137.94.232:80/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236923/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视4K.png" group-title="4K频道",辽宁卫视4K
+http://39.137.94.232:80/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236921/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视4K.png" group-title="4K频道",江西卫视4K
+http://39.137.94.232:80/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236919/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视4K-high.png" group-title="4K频道",贵州卫视4K
+http://39.137.94.232:80/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221237032/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV1.png" group-title="央视频道",CCTV1
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236222/index.m3u8
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV2.png" group-title="央视频道",CCTV2
@@ -36,9 +46,9 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236393/index.m3u8
 #EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV3.png" group-title="央视频道",CCTV3
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236244/index.m3u8
 #EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV4.png" group-title="央视频道",CCTV4
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236442/index.m3u8
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229749/114276458.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5.png" group-title="央视频道",CCTV5
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236444/index.m3u8
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232648/341733164.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5+.png" group-title="央视频道",CCTV5+
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236306/index.m3u8
 #EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV6.png" group-title="央视频道",CCTV6
@@ -261,7 +271,7 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236207/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/优优宝贝.png" group-title="数字频道",优优宝贝
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229380/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="移动" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV移动.png" group-title="数字频道",移动高清
+#EXTINF:-1 tvg-name="移动高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV移动.png" group-title="数字频道",移动高清
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229434/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="Y+" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/Y+.png" group-title="数字频道",Y+
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229999/1/index.m3u8?fmt=ts2hls
