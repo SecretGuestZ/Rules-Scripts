@@ -1,5 +1,6 @@
-# From ConnersHua/RuleGO Direct.list & Direct+.list
-# Modified 2026/01/07
+# From https://github.com/ConnersHua/RuleGo/blob/master/Surge/Ruleset/Direct.list
+#      https://github.com/ConnersHua/RuleGo/blob/master/Surge/Ruleset/Direct%2B.list
+# Modified 2026/12/30
 
 # Direct
 DOMAIN-SUFFIX,flyert.com
@@ -50,7 +51,7 @@ DOMAIN,update.googleapis.com
 DOMAIN,dl.google.com
 DOMAIN,dl.l.google.com
 DOMAIN,redirector.gvt1.com
-DOMAIN,update.googleapis.com
+
 # > Google Flights
 DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN-SUFFIX,googletraveladservices-cn.com
