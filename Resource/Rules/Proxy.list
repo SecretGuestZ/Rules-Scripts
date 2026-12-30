@@ -1,5 +1,5 @@
 # From RuleGO:https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list
-# Modified: @SecretGuestZ 2026/03/06
+# Modified: @SecretGuestZ 2026/12/30
 
 # Proxy
 DOMAIN-SUFFIX,500px.com
@@ -24,10 +24,14 @@ DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,behance.net
 DOMAIN-SUFFIX,bit.ly
+DOMAIN-SUFFIX,bittorrent.com
 DOMAIN-SUFFIX,bloglovin.com
 DOMAIN-SUFFIX,blubrry.com
 DOMAIN-SUFFIX,box.com
 DOMAIN-SUFFIX,brave.com
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.social
 DOMAIN-SUFFIX,bullguard.com
 DOMAIN-SUFFIX,cachefly.com
 DOMAIN-SUFFIX,cachefly.net
@@ -65,6 +69,7 @@ DOMAIN-SUFFIX,feedly.com
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flipboard.com
 DOMAIN-SUFFIX,flitto.com
+DOMAIN-SUFFIX,forbes.com
 DOMAIN-SUFFIX,foreignaffairs.com
 DOMAIN-SUFFIX,foreignpolicy.com
 DOMAIN-SUFFIX,generated.photos
@@ -98,6 +103,7 @@ DOMAIN-SUFFIX,justpaste.it
 DOMAIN-SUFFIX,jwplayer.com
 DOMAIN-SUFFIX,kakao.com
 DOMAIN-SUFFIX,kobo.com
+DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,listennotes.com
 DOMAIN-SUFFIX,livestream.com
 DOMAIN-SUFFIX,mailchimp.com
@@ -107,6 +113,7 @@ DOMAIN-SUFFIX,medium.com
 DOMAIN-SUFFIX,mega.co.nz
 DOMAIN-SUFFIX,mega.io
 DOMAIN-SUFFIX,mega.nz
+DOMAIN-SUFFIX,metamask.io
 DOMAIN-SUFFIX,mixlr.com
 DOMAIN-SUFFIX,mod.io
 DOMAIN-SUFFIX,monica.im
@@ -114,12 +121,14 @@ DOMAIN-SUFFIX,moon.fm
 DOMAIN-SUFFIX,mubi.com
 DOMAIN-SUFFIX,myspace.com
 DOMAIN-SUFFIX,myspacecdn.com
+DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,nbcnews.com
 DOMAIN-SUFFIX,neowin.net
 DOMAIN-SUFFIX,netsarang.com
 DOMAIN-SUFFIX,newstatesman.com
 DOMAIN-SUFFIX,newsweek.com
 DOMAIN-SUFFIX,newyorker.com
+DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,now.com
 DOMAIN-SUFFIX,ok.ru
 DOMAIN-SUFFIX,omny.fm
@@ -133,6 +142,7 @@ DOMAIN-SUFFIX,patreon.com
 DOMAIN-SUFFIX,pcloud.com
 DOMAIN-SUFFIX,peing.net
 DOMAIN-SUFFIX,player.fm
+DOMAIN-SUFFIX,pocketcasts.com
 DOMAIN-SUFFIX,podbean.com
 DOMAIN-SUFFIX,prism-break.org
 DOMAIN-SUFFIX,privoxy.org
@@ -148,6 +158,7 @@ DOMAIN-SUFFIX,redditlist.com
 DOMAIN-SUFFIX,resilio.com
 DOMAIN-SUFFIX,rsshub.app
 DOMAIN-SUFFIX,rthk.hk
+DOMAIN-SUFFIX,rustdesk.com
 DOMAIN-SUFFIX,scmp.com
 DOMAIN-SUFFIX,scribd.com
 DOMAIN-SUFFIX,search.com
@@ -168,6 +179,7 @@ DOMAIN-SUFFIX,straitstimes.com
 DOMAIN-SUFFIX,streamable.com
 DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,swissinfo.ch
+DOMAIN-SUFFIX,talkatone.com
 DOMAIN-SUFFIX,tapatalk.com
 DOMAIN-SUFFIX,techspot.com
 DOMAIN-SUFFIX,textnow.me
@@ -186,6 +198,7 @@ DOMAIN-SUFFIX,tiny.cc
 DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,tortoisesvn.net
 DOMAIN-SUFFIX,tradingview.com
+DOMAIN-SUFFIX,trustwallet.com
 DOMAIN-SUFFIX,turbobit.net
 DOMAIN-SUFFIX,tutanota.com
 DOMAIN-SUFFIX,typeset.io
@@ -218,7 +231,6 @@ DOMAIN-SUFFIX,you-get.org
 DOMAIN-SUFFIX,zaobao.com
 DOMAIN-SUFFIX,zello.com
 DOMAIN-SUFFIX,zeronet.io
-DOMAIN-SUFFIX,z-lib.org
 DOMAIN-SUFFIX,zophar.net
 DOMAIN-SUFFIX,zyxel.com
 DOMAIN,cdn.jsdelivr.net
@@ -341,6 +353,7 @@ DOMAIN-SUFFIX,wikileaks.org
 DOMAIN-SUFFIX,wikimedia.org
 DOMAIN-SUFFIX,wikimediafoundation.org
 DOMAIN-SUFFIX,wikinews.org
+DOMAIN-SUFFIX,wikipedia.com
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,wikiquote.org
 DOMAIN-SUFFIX,wikisource.org
@@ -358,10 +371,9 @@ DOMAIN,disk.yandex.com
 # > Z-Library
 DOMAIN-SUFFIX,articles.sk
 DOMAIN-SUFFIX,go-to-library.sk
-DOMAIN-SUFFIX,singlelogin.re
+DOMAIN-SUFFIX,library-access.sk
 DOMAIN-SUFFIX,singlelogin.rs
-DOMAIN-SUFFIX,z-lib.gs
-DOMAIN-SUFFIX,z-library.rs
+DOMAIN-SUFFIX,z-library.sk
 # (Region-Restricted Access Denied)
 DOMAIN-SUFFIX,cnbeta.com.tw
 DOMAIN-SUFFIX,engadget.com
@@ -382,7 +394,6 @@ DOMAIN,new.c.mi.com
 
 # > Apple
 DOMAIN-SUFFIX,appsto.re // Apple URL Shortener
-# DOMAIN-SUFFIX,smoot.apple.com // Spotlight
 DOMAIN,amp-api.podcasts.apple.com // Podcasts
 DOMAIN,beta.music.apple.com // Apple Music Web
 DOMAIN,books.itunes.apple.com // iBooks Store download
@@ -393,12 +404,9 @@ DOMAIN,radio.itunes.apple.com // Apple Music Radio
 # DOMAIN,apps.apple.com
 # DOMAIN,books.apple.com
 # DOMAIN,itunes.apple.com
-# DOMAIN,tv.apple.com
-# AppleNews 由iRingo插件处理
+# Apple News（中国大陆不可用；需外区账号/地区）
 USER-AGENT,AppleNews*
 USER-AGENT,com.apple.news*
-# DOMAIN,gspe1-ssl.ls.apple.com //proxy后系统自带地图变成国外数据，已在iRingo定位插件中MITM
-# DOMAIN,gateway.icloud.com //icloud网关，TV、news需走代理
 DOMAIN-SUFFIX,apple.news
 DOMAIN,news-assets.apple.com
 DOMAIN,news-client.apple.com
@@ -406,7 +414,7 @@ DOMAIN,news-client-search.apple.com
 DOMAIN,news-edge.apple.com
 DOMAIN,news-events.apple.com
 DOMAIN,apple.comscoreresearch.com
-# AppleTV 由iRingo插件处理
+# Apple TV app（中国大陆不可用；需非 CN 账号）
 DOMAIN,np-edge.itunes.apple.com
 DOMAIN,play-edge.itunes.apple.com
 DOMAIN-SUFFIX,tv.apple.com
@@ -430,7 +438,7 @@ DOMAIN-SUFFIX,skype.com
 
 # From ACL4SSR: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/refs/heads/master/Clash/ProxyLite.list
 # 已去重，并删除国外域名等
-# Modified 2026/01/07
+# Modified 2026/12/30
 
 # MyList && Other
 DOMAIN-SUFFIX,1password.com
@@ -596,7 +604,6 @@ DOMAIN-SUFFIX,playartifact.com
 DOMAIN-SUFFIX,steam-chat.com
 DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steampowered.com
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamstat.us
 DOMAIN,steambroadcast.akamaized.net
